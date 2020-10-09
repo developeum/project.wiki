@@ -1,2 +1,2 @@
 Архитектура БД на данный момент не закрепилась и может меняться
-![](https://sun9-64.userapi.com/lrKp-26HEvVbfnaKd5MTZD9Hi_I9GRmTZtH0sg/x6dieRJjgVA.jpg)
+![](https://sun9-46.userapi.com/ehhX94ocJL-i1uWowPIPppLwpVJZKg1oJd84SA/wVelW2YnECc.jpg)
